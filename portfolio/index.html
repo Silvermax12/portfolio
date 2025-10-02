@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Silvermax | Portfolio</title>
+    <meta name="description" content="Silvermax – Frontend developer portfolio showcasing HTML, CSS, and JavaScript projects." />
+    <meta name="theme-color" content="#0b0f14" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#home">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a href="#home" class="brand" aria-label="Go to home">Silvermax</a>
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Toggle navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+          <ul id="nav-list" class="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="nav-cta">
+              <a class="btn btn-ghost" href="https://github.com/Silvermax12" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home" class="site-main" tabindex="-1">
+      <section class="hero container" aria-label="Introduction">
+        <div class="hero-content">
+          <h1>Silvermax</h1>
+          <p class="subtitle">Frontend Developer crafting clean, modern, and responsive web experiences with HTML, CSS, and JavaScript.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore Projects</a>
+            <a class="btn btn-ghost" href="https://github.com/Silvermax12" target="_blank" rel="noopener">View GitHub</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true"></div>
+      </section>
+
+      <section id="projects" class="section container" aria-label="Projects">
+        <div class="section-head">
+          <h2>Projects</h2>
+          <p class="section-subtitle">Auto-listed from the <a href="https://github.com/Silvermax12/frontend_projects" target="_blank" rel="noopener">frontend_projects</a> repository.</p>
+        </div>
+
+        <div id="projects-grid" class="projects-grid" aria-live="polite">
+          <!-- Skeleton placeholders, replaced by JS -->
+          <div class="card skeleton"></div>
+          <div class="card skeleton"></div>
+          <div class="card skeleton"></div>
+          <div class="card skeleton"></div>
+          <div class="card skeleton"></div>
+          <div class="card skeleton"></div>
+        </div>
+      </section>
+
+      <section id="skills" class="section container" aria-label="Skills">
+        <div class="section-head"><h2>Skills</h2></div>
+        <ul class="skills">
+          <li class="chip">HTML</li>
+          <li class="chip">CSS</li>
+          <li class="chip">JavaScript</li>
+        </ul>
+      </section>
+
+      <section id="contact" class="section container" aria-label="Contact">
+        <div class="section-head"><h2>Contact</h2></div>
+        <form id="contact-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+              <small class="error" data-for="name"></small>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+              <small class="error" data-for="email"></small>
+            </div>
+            <div class="field field-full">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="How can I help?" required></textarea>
+              <small class="error" data-for="message"></small>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Silvermax. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="https://github.com/Silvermax12" target="_blank" rel="noopener">GitHub</a>
+          <a href="#home">Back to top</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+  </html>
+
+
