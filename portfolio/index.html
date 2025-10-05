@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Silvermax | Portfolio</title>
-    <meta name="description" content="Silvermax – Frontend developer portfolio showcasing HTML, CSS, and JavaScript projects." />
+    <title>Ale-Alaba Oluwafemi | Portfolio</title>
+    <meta name="description" content="Ale-Alaba Oluwafemi – Computer Science student and Frontend Developer seeking internship opportunities. Proficient in Python, Dart/Flutter, HTML, CSS, and JavaScript." />
     <meta name="theme-color" content="#0b0f14" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,7 +18,7 @@
 
     <header class="site-header" role="banner">
       <div class="container header-inner">
-        <a href="#home" class="brand" aria-label="Go to home">Silvermax</a>
+        <a href="#home" class="brand" aria-label="Go to home">Ale-Alaba Oluwafemi</a>
         <nav class="nav" aria-label="Primary">
           <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Toggle navigation">
             <span class="bar"></span>
@@ -27,6 +27,7 @@
           </button>
           <ul id="nav-list" class="nav-list">
             <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -41,8 +42,8 @@
     <main id="home" class="site-main" tabindex="-1">
       <section class="hero container" aria-label="Introduction">
         <div class="hero-content">
-          <h1>Silvermax</h1>
-          <p class="subtitle">Frontend Developer crafting clean, modern, and responsive web experiences with HTML, CSS, and JavaScript.</p>
+          <h1>Ale-Alaba Oluwafemi</h1>
+          <p class="subtitle">Computer Science Student & Frontend Developer seeking internship opportunities to apply programming skills and academic knowledge in a professional environment.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#projects">Explore Projects</a>
             <a class="btn btn-ghost" href="https://github.com/Silvermax12" target="_blank" rel="noopener">View GitHub</a>
@@ -51,14 +52,40 @@
         <div class="hero-art" aria-hidden="true"></div>
       </section>
 
+      <section id="about" class="section container" aria-label="About">
+        <div class="section-head">
+          <h2>About Me</h2>
+        </div>
+        <div class="about-content">
+          <div class="about-text">
+            <p>I am a motivated and diligent Computer Science student at Redeemer's University, expected to graduate in September 2026. I am seeking internship opportunities to leverage my programming skills, academic knowledge, and enthusiasm for technology in a practical and professional environment.</p>
+            <p>Throughout my studies, I've developed a strong foundation in both frontend and backend technologies, with hands-on experience in Python and Dart (Flutter) development. My passion lies in creating efficient, user-friendly applications and solving complex problems through code.</p>
+          </div>
+          <div class="about-details">
+            <div class="detail-item">
+              <h3>Education</h3>
+              <p>Bachelor of Science in Computer Science<br>
+              Redeemer's University<br>
+              Expected Graduation: September 2026</p>
+            </div>
+            <div class="detail-item">
+              <h3>Contact</h3>
+              <p>Email: alealabafemi01@gmail.com<br>
+              Phone: 07040404469<br>
+              GitHub: <a href="https://github.com/Silvermax12" target="_blank" rel="noopener">github.com/Silvermax12</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="projects" class="section container" aria-label="Projects">
         <div class="section-head">
-          <h2>Projects</h2>
-          <p class="section-subtitle">Auto-listed from the <a href="https://github.com/Silvermax12/frontend_projects" target="_blank" rel="noopener">frontend_projects</a> repository.</p>
+          <h2>Frontend Projects</h2>
+          <p class="section-subtitle"><a href="https://github.com/Silvermax12/frontend_projectqs" target="_blank" rel="noopener"></a></p>
         </div>
 
         <div id="projects-grid" class="projects-grid" aria-live="polite">
-          <!-- Skeleton placeholders, replaced by JS -->
+         
           <div class="card skeleton"></div>
           <div class="card skeleton"></div>
           <div class="card skeleton"></div>
@@ -70,16 +97,32 @@
 
       <section id="skills" class="section container" aria-label="Skills">
         <div class="section-head"><h2>Skills</h2></div>
-        <ul class="skills">
-          <li class="chip">HTML</li>
-          <li class="chip">CSS</li>
-          <li class="chip">JavaScript</li>
-        </ul>
+        <div class="skills-grid">
+          <div class="skills-category">
+            <h3>Programming Languages</h3>
+            <ul class="skills">
+              <li class="chip">Python</li>
+              <li class="chip">Dart (Flutter)</li>
+              <li class="chip">HTML</li>
+              <li class="chip">CSS</li>
+              <li class="chip">JavaScript</li>
+            </ul>
+          </div>
+          <div class="skills-category">
+            <h3>Soft Skills</h3>
+            <ul class="skills">
+              <li class="chip">Adaptability</li>
+              <li class="chip">Teamwork</li>
+              <li class="chip">Communication</li>
+              <li class="chip">Problem Solving</li>
+            </ul>
+          </div>
+        </div>
       </section>
 
       <section id="contact" class="section container" aria-label="Contact">
         <div class="section-head"><h2>Contact</h2></div>
-        <form id="contact-form" novalidate>
+        <form id="contact-form" action="https://formspree.io/f/meorzzjn" method="POST" novalidate>
           <div class="form-grid">
             <div class="field">
               <label for="name">Name</label>
@@ -107,15 +150,17 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p>© <span id="year"></span> Silvermax. All rights reserved.</p>
+        <p>© <span id="year"></span> Ale-Alaba Oluwafemi. All rights reserved.</p>
         <div class="footer-links">
-          <a href="https://github.com/Silvermax12" target="_blank" rel="noopener">GitHub</a>
           <a href="#home">Back to top</a>
         </div>
       </div>
     </footer>
 
     <script src="script.js" defer></script>
+    <div id="react-badge-root"></div>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
   </body>
   </html>
 
